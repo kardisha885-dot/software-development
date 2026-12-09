@@ -499,4 +499,3 @@ The application provides a foundation for future research involving verified cri
 **Programme:** B.S. LL.B. (Data Science)
 
 **Institution:** National Law University Meghalaya
- 
